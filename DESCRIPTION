@@ -1,8 +1,9 @@
 Package: prseval
 Title: Tools for Polygenic Risk Scores Validation (Testing Step)
 Version: 0.0.0.9000
-Authors@R: 
-    person("Flávia", "E. Rius", , "flaviaerius@gmail.com", role = c("aut", "cre"))
+Authors@R: c(
+    person("Flávia", "E. Rius", , "flaviaerius@gmail.com", role = c("aut", "cre", "cph")),
+    person("Mendelics", role = "cph", comment = "Copyright holder of the original code (2025-2026)"))
 Description: {prseval} contains tools to prepare data and calculate metrics and statistics for Polygenic (Risk) Scores (PGS/PRS) evaluation.
 License: MIT + file LICENSE
 Encoding: UTF-8

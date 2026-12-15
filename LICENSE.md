@@ -1,6 +1,11 @@
 # MIT License
 
 Copyright (c) 2025 prseval authors
+Copyright (c) 2026 Flávia E. Rius
+
+The 2025 copyright notice refers to the original prseval package by Mendelics
+(https://github.com/mendelics-archive/prseval). The 2026 notice refers to
+modifications made in this repository (https://github.com/flaviaerius/prseval).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
